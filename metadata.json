@@ -1,0 +1,7 @@
+{
+  "name": "StudentAI Expense Analyser",
+  "description": "An AI-powered financial companion for students to track spending, scan receipts, and get personalized savings advice using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
